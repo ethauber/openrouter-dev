@@ -1,0 +1,43 @@
+(openrouter-quickstart)  ~/Dev/ai/omo/openrouter-quickstart/ python streaming_demo.py
+OpenRouter Streaming API Demo
+==================================================
+
+🎯 Simple Streaming Demo
+==================================================
+🤖 Streaming response from openai/gpt-4.1-nano...
+==================================================
+⏳ Processing...⏳ Processing...Quantum computing is a type of computing that uses tiny particles called quantum bits, or qubits, which can be in multiple states at once. This allows quantum computers to process many different possibilities simultaneously, making them potentially much faster for certain tasks. In simple terms, it's like having a super-powerful calculator that can solve complex problems more quickly than regular computers.
+==================================================
+✅ Stream completed!
+
+==================================================
+
+🚀 Streaming with Cancellation Demo
+==================================================
+Starting stream... (this will run for a few seconds)
+Note: In a real application, you could cancel this stream
+🤖 Streaming response from openai/gpt-4.1-nano...
+==================================================
+⏳ Processing...Commander Elena Vega gazed out the viewport of the *Celestial Voyager*, her eyes tracing the swirling tapestry of stars and distant galaxies. After months of travel through the uncharted depths of the Orion arm, her shipâs sensors had finally detected a promising signalâan anomaly from what appeared to be a previously unknown planet orbiting a faint red dwarf star. Heart pounding with anticipation, she set a course for the luminous world below.
+
+As the *Voyager* descended through the thick atmosphere, Elena marveled at the shifting hues of the clouds. They shimmered in iridescent shadesâdeep violet, fiery orange, and luminous turquoiseâlike the surface of a gem. The sky was streaked with wisps of luminous gases that glowed faintly in the twilight, casting an otherworldly glow over the landscape. The planetâs surface was a wild mosaic: towering jagged mountains with glaciers perched atop craggy peaks, sprawling forests of bioluminescent flora, and shimmering lakes that reflected the sky like molten silver.
+
+Elenaâs exploration pod touched down amidst a grove of towering crystalline trees that sparkled with an internal light, their translucent leaves whispering softly in the gentle alien breeze. As she stepped onto the soft, spongy groundâa curious blend of moss and fibrous plant matterâher senses buzzed with the richness of this new world. The air was thick yet breathable, tinged with sweet and spicy scents that seemed to dance in the environment.
+
+Adjusting her suitâs scanner, Elena began her survey. The terrain was alive with movement: iridescent insects darted between the trees, their delicate constellations of wings shimmering like stained glass. Strange, flowering plants sprouted in clusters, their petals pulsing softly with a bluish glowâa sign of complex biological processes. In the distance, she spotted what appeared to be a herd of creatures grazing on the luminous grasses. Their bodies were sleek and elongated, covered in iridescent scales that refracted the planetâs dim light, making them shimmer like living gemstones.
+
+As Elena ventured further, she came upon a clearingâa shimmering pool of placid water that seemed to hover just above the ground, glowing faintly from within. Approaching cautiously, she noted the reflections rippling with transient patterns of color, almost like a living mosaic. She saw peculiar shapes moving beneath the surfaceâpossibly aquatic life adapted to the planet's unique environment.
+
+Suddenly, the air vibrated with a gentle, musical humâan otherworldly melody that resonated deep within her bones. Turning toward the source, she uncovered an imposing monolithâan ancient structure carved from a dark, porous stone, covered in intricate glyphs that shimmered with bioluminescent pigments. The glyphs seemed to pulse in rhythm with the humming, as if the planet itself was alive and communicating through this silent language of symbols.
+
+Elena carefully documented the glyphs with her holo-scanner, sensing that this was a site of significant importance. Was it a monument, a beacon, or perhaps some form of alien consciousness? Her mind raced with questions, each more profound than the last.
+
+As the sun dipped below the horizon, painting the sky with streaks of crimson and gold, Elena felt a profound sense of discovery. This planetâher first truly alien worldâwas a realm teeming with life and mysteries waiting to be unraveled. She knew that her journey had only just begun; beneath its shimmering surface lay stories and histories yet to be revealed.
+
+With a deep breath, she activated her communication link back to the *Celestial Voyager*, her voice steady and filled with awe: âCommander Vega to shipâI've found a planet of incredible beauty and complexity. Thereâs evidence of intelligent life, and I believe we're witnessing just the beginning of something extraordinary.â
+
+As darkness fell over the alien landscape, Elena gazed upward once more, her heart swelling with wonder and curiosity. She was the first human to step onto this mysterious world, and with each passing moment, she felt an unshakable conviction: this planet would change everything.
+==================================================
+✅ Stream completed!
+
+⏱️  Total time: 9.38 seconds
